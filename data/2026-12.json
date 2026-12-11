@@ -7,10 +7,17 @@
 
   "contribuintes": [
     {
-      "nome": "SG VIVIANE",
+      "nome": "SO RIGO",
       "cota_sugerida": 30.00,
       "pago": true,
       "valor_pago": 30.00,
+      "data_pagamento": "2026-12-07"
+    },
+    {
+      "nome": "SG VIVIANE",
+      "cota_sugerida": 30.00,
+      "pago": true,
+      "valor_pago": 15.00,
       "data_pagamento": "2026-12-07"
     },
     {
@@ -157,20 +164,74 @@
 
   "contribuintes_itens": [
     {
-      "nome": "---",
-      "item": "---",
-      "data": "2026-12-01"
+      "nome": "TEN ADEODATO",
+      "item": "ACHOC. QUENTE CREMOSO",
+      "data": "2026-12-07"
     }
   ],
 
   "gastos": [    
     {
-      "data": "2026-11-01",
+      "data": "2026-12-07",
       "categoria": "COMIDA",
-      "item": "---",
-      "local": "---",
+      "item": "BALA MY 500G",
+      "local": "ASSAI",
       "quantidade": 1,
-      "valor_total": 0.00,
+      "valor_total": 17.90,
+      "responsavel": "WALLACE FREIRE"
+    };
+    {
+      "data": "2026-12-07",
+      "categoria": "COMIDA",
+      "item": "AMENDOIM",
+      "local": "ASSAI",
+      "quantidade": 1,
+      "valor_total": 27.90,
+      "responsavel": "WALLACE FREIRE"
+    };
+    {
+      "data": "2026-12-07",
+      "categoria": "COMIDA",
+      "item": "FILTRO DE PAPEL 3UN",
+      "local": "ASSAI",
+      "quantidade": 1,
+      "valor_total": 17.37,
+      "responsavel": "WALLACE FREIRE"
+    };
+    {
+      "data": "2026-12-07",
+      "categoria": "COMIDA",
+      "item": "BISCOITO AMANT. CHOC. 4UN",
+      "local": "ASSAI",
+      "quantidade": 1,
+      "valor_total": 33.80,
+      "responsavel": "WALLACE FREIRE"
+    };
+    {
+      "data": "2026-12-07",
+      "categoria": "COMIDA",
+      "item": "CANELA EM PÓ",
+      "local": "ASSAI",
+      "quantidade": 1,
+      "valor_total": 7.99,
+      "responsavel": "WALLACE FREIRE"
+    };
+    {
+      "data": "2026-12-07",
+      "categoria": "COMIDA",
+      "item": "ADOC. ZERO CAL STEVIA",
+      "local": "ASSAI",
+      "quantidade": 1,
+      "valor_total": 12.57,
+      "responsavel": "WALLACE FREIRE"
+    }
+    {
+      "data": "2026-12-01",
+      "categoria": "COMIDA",
+      "item": "PORTA COPOS BRINDE",
+      "local": "MERCADO LIVRE",
+      "quantidade": 1,
+      "valor_total": 115.00,
       "responsavel": "WALLACE FREIRE"
     }
   ]
