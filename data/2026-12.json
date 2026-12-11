@@ -179,7 +179,7 @@
       "quantidade": 1,
       "valor_total": 17.90,
       "responsavel": "WALLACE FREIRE"
-    };
+    },
     {
       "data": "2026-12-07",
       "categoria": "COMIDA",
@@ -188,7 +188,7 @@
       "quantidade": 1,
       "valor_total": 27.90,
       "responsavel": "WALLACE FREIRE"
-    };
+    },
     {
       "data": "2026-12-07",
       "categoria": "COMIDA",
@@ -197,7 +197,7 @@
       "quantidade": 1,
       "valor_total": 17.37,
       "responsavel": "WALLACE FREIRE"
-    };
+    },
     {
       "data": "2026-12-07",
       "categoria": "COMIDA",
@@ -206,7 +206,7 @@
       "quantidade": 1,
       "valor_total": 33.80,
       "responsavel": "WALLACE FREIRE"
-    };
+    },
     {
       "data": "2026-12-07",
       "categoria": "COMIDA",
@@ -215,7 +215,7 @@
       "quantidade": 1,
       "valor_total": 7.99,
       "responsavel": "WALLACE FREIRE"
-    };
+    },
     {
       "data": "2026-12-07",
       "categoria": "COMIDA",
@@ -224,7 +224,7 @@
       "quantidade": 1,
       "valor_total": 12.57,
       "responsavel": "WALLACE FREIRE"
-    }
+    },
     {
       "data": "2026-12-01",
       "categoria": "COMIDA",
