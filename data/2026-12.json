@@ -172,6 +172,60 @@
 
   "gastos": [    
     {
+      "data": "2026-12-16",
+      "categoria": "UTENSILIO",
+      "item": "GARFO FESTA BCO C/50",
+      "local": "ASSAI",
+      "quantidade": 1,
+      "valor_total": 4.59,
+      "responsavel": "WALLACE FREIRE"
+    },
+    {
+      "data": "2026-12-16",
+      "categoria": "UTENSILIO",
+      "item": "GUARD MAX 31X30 C/50",
+      "local": "ASSAI",
+      "quantidade": 1,
+      "valor_total": 6.90,
+      "responsavel": "WALLACE FREIRE"
+    },
+    {
+      "data": "2026-12-16",
+      "categoria": "UTENSILIO",
+      "item": "PRATO TERMOP PR15 FU",
+      "local": "ASSAI",
+      "quantidade": 1,
+      "valor_total": 7.77,
+      "responsavel": "WALLACE FREIRE"
+    },
+    {
+      "data": "2026-12-16",
+      "categoria": "UTENSILIO",
+      "item": "MINI COLHER GOLD CR C 200",
+      "local": "ASSAI",
+      "quantidade": 1,
+      "valor_total": 9.29,
+      "responsavel": "WALLACE FREIRE"
+    },
+    {
+      "data": "2026-12-16",
+      "categoria": "UTENSILIO",
+      "item": "COLHER STRW ROXA C/50",
+      "local": "ASSAI",
+      "quantidade": 1,
+      "valor_total": 13.49,
+      "responsavel": "WALLACE FREIRE"
+    },
+    {
+      "data": "2026-12-16",
+      "categoria": "UTENSILIO",
+      "item": "COPO TRANSP. TERMOP 150ML",
+      "local": "ASSAI",
+      "quantidade": 1,
+      "valor_total": 7.19,
+      "responsavel": "WALLACE FREIRE"
+    },
+    {
       "data": "2026-12-07",
       "categoria": "COMIDA",
       "item": "BALA MY 500G",
@@ -227,7 +281,7 @@
     },
     {
       "data": "2026-12-01",
-      "categoria": "COMIDA",
+      "categoria": "UTENSILIO",
       "item": "PORTA COPOS BRINDE",
       "local": "MERCADO LIVRE",
       "quantidade": 1,
